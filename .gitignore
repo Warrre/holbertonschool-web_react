@@ -1,0 +1,8 @@
+# Ignore per-task dependencies and build outputs
+TypeScript/**/node_modules/
+TypeScript/**/dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
